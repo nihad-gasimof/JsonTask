@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "18f8",
+      "name": "Nihad Qasimov",
+      "age": 17,
+      "city": "Kurdexani",
+      "img": "https://plus.unsplash.com/premium_photo-1664536392896-cd1743f9c02c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aHVtYW4lMjBiZWluZ3xlbnwwfHwwfHx8MA%3D%3D"
+    }
+  ],
+  "posts": [
+    {
+      "id": "e436",
+      "title": "Parisde Men",
+      "author": "Nihad Qasimov",
+      "img": "https://images.squarespace-cdn.com/content/v1/5e1f533ca36fb5543b4e58d3/304d759f-307e-410b-bcb4-9ca019968980/Screen+Shot+2023-07-16+at+3.25.36+AM.png"
+    }
+  ]
+}

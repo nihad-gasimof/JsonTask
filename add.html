@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New User</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="index.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-users"></i>
+                <span>User Manager</span>
+            </div>
+            <a href="index.html" class="nav-link-back">
+                <i class="fas fa-arrow-left"></i> Back
+            </a>
+        </div>
+    </nav>
+
+    <main class="main-container form-container">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h1><i class="fas fa-user-plus"></i> Add New User</h1>
+                <p>Fill in the details below to add a new team member</p>
+            </div>
+            
+            <form id="userForm" class="modern-form">
+                <div class="form-group">
+                    <label for="name">
+                        <i class="fas fa-user"></i> Full Name
+                    </label>
+                    <input type="text" id="name" name="name" placeholder="Enter full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="age">
+                        <i class="fas fa-birthday-cake"></i> Age
+                    </label>
+                    <input type="number" id="age" name="age" placeholder="Enter age" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="city">
+                        <i class="fas fa-map-marker-alt"></i> City
+                    </label>
+                    <input type="text" id="city" name="city" placeholder="Enter city name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="img">
+                        <i class="fas fa-image"></i> Image URL
+                    </label>
+                    <input type="url" id="img" name="img" placeholder="https://example.com/image.jpg" required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-check"></i> Add User
+                    </button>
+                    <a href="index.html" class="btn btn-secondary">
+                        <i class="fas fa-times"></i> Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 User Management System. All rights reserved.</p>
+    </footer>
+</body>
+</html>
